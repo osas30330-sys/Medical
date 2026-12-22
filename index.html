@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en-NG">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emperor Medicals | Private Medical Centre in Lagos</title>
+<meta name="description" content="Private medical care in Lagos: consultations, health checks, laboratory tests, scans, maternity and child health. Book an appointment online or on WhatsApp.">
+<meta property="og:title" content="Emperor Medicals | Private Medical Centre in Lagos">
+<meta property="og:description" content="Unhurried consultations and clear prices. Book online or on WhatsApp.">
+<meta property="og:type" content="website">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--alt:#f3f5f9;--ink:#0b1b35;--mute:#4d5a70;--line:#dce1ea;--navy:#0b1b35;--gold:#c5a262;--goldtext:#7d612b}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#08101f;--alt:#0e192e;--ink:#eef1f7;--mute:#a9b4c8;--line:#24324d;--goldtext:#d8ba7e}}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--ink);font-family:Manrope,system-ui,sans-serif;line-height:1.7}
+h1,h2,h3,.serif{font-family:'Libre Caslon Display',Georgia,serif;font-weight:400;line-height:1.15}
+h1{font-size:clamp(2.6rem,7vw,5rem)} h2{font-size:clamp(2rem,4.5vw,3.25rem);margin-bottom:1rem} h3{font-size:1.5rem}
+.wrap{max-width:1180px;margin:auto;padding:0 22px}
+section{padding:clamp(70px,10vw,130px) 0}
+.alt{background:var(--alt)} .mute{color:var(--mute)} .gold{color:var(--goldtext)}
+.dark{background:var(--navy);color:#fff}
+.btn{display:inline-block;padding:14px 26px;border-radius:2px;font-weight:700;border:1px solid var(--gold);transition:.25s;text-align:center;cursor:pointer}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(11,27,53,.22)}
+.solid{background:var(--gold);color:#0b1b35}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+header{position:sticky;top:0;z-index:40;background:var(--bg);border-bottom:1px solid var(--line)}
+.navlink:hover{color:var(--goldtext)}
+.photo{background:linear-gradient(150deg,#1d3560,#0b1b35);overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.photo:hover img{transform:scale(1.04)}
+.arch{border-radius:999px 999px 0 0;aspect-ratio:4/5;border:1px solid var(--gold);padding:10px;background:none}
+.arch div{height:100%;border-radius:999px 999px 0 0}
+.row{display:grid;gap:12px;padding:30px 0;border-top:1px solid var(--line);transition:.25s}
+.row:hover{border-color:var(--gold);padding-left:10px}
+.row svg{width:34px;height:34px;stroke:var(--goldtext);fill:none;stroke-width:1.4}
+@media(min-width:800px){.row{grid-template-columns:60px 1fr 1.5fr 190px;align-items:center}.price{text-align:right}}
+details{border-bottom:1px solid var(--line);padding:20px 0} summary{cursor:pointer;font-weight:700}
+.field{width:100%;padding:13px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:2px;margin-top:4px}
+.js .reveal{opacity:0;transform:translateY(20px);transition:.8s} .js .reveal.in{opacity:1;transform:none}
+.sample{font-size:.8rem;border:1px dashed var(--gold);padding:2px 8px;display:inline-block}
+#wa{position:fixed;right:18px;bottom:18px;z-index:50;width:58px;height:58px;border-radius:50%;background:#128c4a;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="dark text-sm">
+  <div class="wrap flex flex-wrap justify-between py-2">
+    <span><a data-tel></a> &nbsp; <a data-mail class="hidden sm:inline"></a></span>
+    <span data-loc></span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap flex items-center justify-between py-4">
+    <a href="#home" class="serif text-2xl">Emperor <span class="gold">Medicals</span></a>
+    <nav id="menu" class="hidden lg:flex space-x-8 font-medium">
+      <a class="navlink" href="#home">Home</a><a class="navlink" href="#about">About</a><a class="navlink" href="#services">Services</a><a class="navlink" href="#testimonials">Testimonials</a><a class="navlink" href="#contact">Contact</a>
+    </nav>
+    <div class="flex items-center">
+      <a href="#contact" class="btn solid hidden sm:inline-block">Book Appointment</a>
+      <button id="burger" class="lg:hidden ml-3 p-2 text-2xl" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+  <div id="mobile" class="hidden lg:hidden wrap pb-5"></div>
+</header>
+
+<main>
+<section id="home" style="padding-top:60px">
+  <div class="wrap grid lg:grid-cols-2 gap-14 items-center">
+    <div>
+      <h1>Medical care that takes its time with you.</h1>
+      <p class="mute text-lg mt-6 max-w-lg">Consultations, tests and follow-up under one roof in Lagos, with the price explained before we begin.</p>
+      <div class="flex flex-col sm:flex-row mt-8">
+        <a href="#contact" class="btn solid sm:mr-4 mb-3">Book Appointment</a>
+        <a href="#services" class="btn mb-3">See services and prices</a>
+      </div>
+    </div>
+    <div class="photo arch w-full max-w-md mx-auto"><div class="photo"><img data-img="1559839734-2b71ea197ec2" alt="Doctor in a white coat at the clinic" fetchpriority="high"></div></div>
+  </div>
+</section>
+
+<div class="dark"><div id="trust" class="wrap grid grid-cols-2 md:grid-cols-4 gap-8 py-10 text-center"></div></div>
+
+<section id="about">
+  <div class="wrap grid lg:grid-cols-2 gap-14 items-center">
+    <div class="photo" style="aspect-ratio:4/3"><img loading="lazy" data-img="1519494026892-80bbd2d6fd0d" alt="Bright hospital corridor"></div>
+    <div class="reveal">
+      <h2>Why we opened our doors</h2>
+      <p class="mute">Many of us have sat for three hours in a waiting room, seen a doctor for five minutes, and left unsure what was wrong or what it would cost. Emperor Medicals was set up to do the opposite.</p>
+      <p class="mute mt-4">We book appointments at set times. We explain results in ordinary language. We tell you the fee before a test is done, and we call to check how you are getting on afterwards.</p>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="alt">
+  <div class="wrap">
+    <h2>Services and fees</h2>
+    <p class="mute mb-10 max-w-xl">Final cost depends on what your doctor recommends. You approve it first.</p>
+    <div id="svc"></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="mb-10">Why patients choose us</h2>
+    <div id="why" class="grid sm:grid-cols-2 gap-10"></div>
+  </div>
+</section>
+
+<section id="testimonials" class="dark">
+  <div class="wrap">
+    <h2>What patients say</h2>
+    <p class="demo sample mb-8">Sample reviews. Replace with real ones, shared with permission.</p>
+    <div id="reviews" class="grid md:grid-cols-3 gap-10"></div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <h2 class="mb-2">Inside the centre</h2>
+    <p class="demo sample mb-8">Stock photos. Replace with photos of your facility.</p>
+    <div id="gal" class="grid grid-cols-2 md:grid-cols-3 gap-4"></div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap" style="max-width:820px">
+    <h2 class="mb-8">Questions people ask</h2>
+    <div id="faq"></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap grid lg:grid-cols-2 gap-14">
+    <div>
+      <h2>Book your visit</h2>
+      <p class="mute mb-6">Send your request on WhatsApp. We will reply to confirm a time.</p>
+      <form id="form">
+        <label class="block mb-4">Full name<input class="field" name="name" required autocomplete="name"></label>
+        <label class="block mb-4">Phone number<input class="field" name="phone" type="tel" required autocomplete="tel" pattern="[0-9+ ]{10,16}"></label>
+        <label class="block mb-4">Service<select class="field" name="service" id="pick"></select></label>
+        <label class="block mb-4">Preferred date<input class="field" name="date" type="date" id="date"></label>
+        <label class="block mb-4">Anything we should know? (optional)<textarea class="field" name="note" rows="3"></textarea></label>
+        <button class="btn solid w-full">Continue on WhatsApp</button>
+        <p id="ok" role="status" class="hidden mt-4 font-bold gold">Your request is ready. Press send in WhatsApp to complete your booking. <a id="again" class="underline" target="_blank" rel="noopener">Open WhatsApp</a></p>
+      </form>
+    </div>
+    <div>
+      <h3 class="mb-3">Opening hours</h3>
+      <div id="hours" class="mb-6"></div>
+      <p class="mb-1" data-loc></p>
+      <p class="mb-5"><a data-tel></a><br><a data-mail></a></p>
+      <a class="btn mb-6" data-wa target="_blank" rel="noopener">Chat on WhatsApp</a>
+      <iframe id="map" title="Map to Emperor Medicals" class="w-full" height="300" style="border:0" loading="lazy"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="dark py-14">
+  <div class="wrap grid md:grid-cols-3 gap-10">
+    <div><p class="serif text-2xl">Emperor Medicals</p><p>Private medical care in Lagos.</p></div>
+    <div><a href="#about">About</a><br><a href="#services">Services</a><br><a href="#contact">Book Appointment</a></div>
+    <div id="social"></div>
+  </div>
+  <p class="wrap mt-10 text-sm">© <span id="year"></span> Emperor Medicals. All rights reserved. In an emergency, go to the nearest hospital or call 112.</p>
+</footer>
+
+<a id="wa" data-wa target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.3z"/><path d="M8.5 8c0 4 3.500 7.500 7.500 7.500l1-2-2.500-1-1 1c-1.500-.5-2.500-1.500-3-3l1-1-1-2.500z"/></svg>
+</a>
+
+<script>
+/* ===== EDIT YOUR DETAILS HERE ===== */
+const C={
+  demo:true, // set to false once every sample item is real
+  phone:"+234 800 000 0000",
+  whatsapp:"2348000000000",
+  email:"hello@example.com",
+  address:"Victoria Island, Lagos",
+  hours:[["Monday to Friday","8:00am – 6:00pm"],["Saturday","9:00am – 3:00pm"],["Sunday","Closed"]],
+  trust:[["10+","Years of experience"],["5,000+","Patients seen"],["4.9 / 5","Patient rating"],["Certified","Add your registration"]],
+  social:{Instagram:"",Facebook:"",LinkedIn:""}
+};
+const S=[
+ ["General consultation","A full conversation with a doctor about symptoms, history and next steps.","₦15,000 – ₦30,000","M7 3v7a5 5 0 0 0 10 0V3M12 15v2a4 4 0 0 0 8 0v-3"],
+ ["Health check","Blood pressure, blood sugar, cholesterol, organ function and a written review.","₦45,000 – ₦150,000","M3 12h4l3-7 4 14 3-7h4"],
+ ["Laboratory tests","Malaria, typhoid, blood count, hormone and infection screening.","₦3,500 – ₦60,000","M9 3h6M10 3v6l-5 10a1.500 1.500 0 0 0 1.500 2h11a1.500 1.500 0 0 0 1.500-2l-5-10V3"],
+ ["Ultrasound scans","Pregnancy, abdominal and pelvic scans with a clear report.","₦15,000 – ₦45,000","M4 5h16v12H4zM9 21h6M8 14a5 5 0 0 1 8 0"],
+ ["Antenatal care","Scheduled reviews, tests and guidance through pregnancy.","₦120,000 – ₦350,000","M12 21S4 15 4 9a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 6-8 12-8 12z"],
+ ["Child health","Sick visits, growth monitoring and immunisation advice.","₦12,000 – ₦40,000","M12 3a5 5 0 1 0 0 10 5 5 0 0 0 0-10zM5 21c1-7 13-7 14 0"]];
+const W=[["Set appointment times","You are booked for a time, so you can plan your day around it."],["Fees told up front","You hear the cost and agree to it before any test or treatment."],["Plain explanations","You leave knowing what we found and what to do next."],["Follow-up","We check on your progress and review results with you."]];
+const R=[["Adaeze Okonkwo","The doctor explained my results line by line. I finally understood what to change.","1531123897727-8f129e1688ce"],["Tunde Bakare","I was seen close to my booked time and knew the fee before the tests.","1506794778202-cad84cf45f1d"],["Hauwa Ibrahim","They were patient with my daughter and called two days later to check on her.","1589156280159-27698a70f29e"]];
+const F=[["How much is a consultation?","A general consultation is ₦15,000 to ₦30,000, depending on the doctor you see. Tests are charged separately."],["Do I need an appointment?","We recommend one so you wait less. Call or send a WhatsApp message to ask about same-day visits."],["Do you accept HMOs?","Cover depends on your plan. Send us your HMO's name before your visit and we will confirm."],["When will my test results be ready?","Many routine tests are ready the same day. Some take several days, and we will tell you which before we take your sample."],["What should I bring?","Bring an ID, your HMO card if you have one, past results and the medicines you currently take."]];
+
+const $=i=>document.getElementById(i), all=(s,f)=>document.querySelectorAll(s).forEach(f);
+const wa=t=>`https://wa.me/${C.whatsapp}?text=${encodeURIComponent(t)}`;
+const img=(id,w)=>`https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=75`;
+all('[data-tel]',a=>{a.textContent=C.phone;a.href='tel:'+C.phone.replace(/ /g,'')});
+all('[data-mail]',a=>{a.textContent=C.email;a.href='mailto:'+C.email});
+all('[data-loc]',e=>e.textContent=C.address);
+all('[data-wa]',a=>a.href=wa('Hello Emperor Medicals, I would like to book an appointment.'));
+$('trust').innerHTML=C.trust.map(t=>`<div><p class="serif text-4xl" style="color:#c5a262">${t[0]}</p><p>${t[1]}</p>${C.demo?'<p class="text-xs opacity-70">sample</p>':''}</div>`).join('');
+$('svc').innerHTML=S.map(s=>`<div class="row reveal"><svg viewBox="0 0 24 24"><path d="${s[3]}"/></svg><h3>${s[0]}</h3><p class="mute">${s[1]}</p><p class="price font-bold gold">${s[2]}</p></div>`).join('');
+$('why').innerHTML=W.map(w=>`<div class="reveal" style="border-left:2px solid var(--gold);padding-left:20px"><h3>${w[0]}</h3><p class="mute mt-2">${w[1]}</p></div>`).join('');
+$('reviews').innerHTML=R.map(r=>`<figure class="reveal"><p aria-label="5 out of 5 stars" style="color:#c5a262">★★★★★</p><blockquote class="serif text-2xl my-4">${r[1]}</blockquote><figcaption class="flex items-center"><img loading="lazy" src="${img(r[2],120)}" alt="" class="w-12 h-12 rounded-full object-cover mr-3" onerror="this.remove()">${r[0]}</figcaption></figure>`).join('');
+$('gal').innerHTML=["1579684385127-1ef15d508118","1586773860418-d37222d8fce3","1579154204601-01588f351e67","1538108149393-fbbd81895907","1576091160399-112ba8d25d1d","1631217868264-e5b90bb7e133"].map(i=>`<div class="photo" style="aspect-ratio:1"><img loading="lazy" data-img="${i}" alt="Medical care setting"></div>`).join('');
+all('[data-img]',e=>{e.onerror=()=>e.style.display='none';e.src=img(e.dataset.img,900)});
+$('faq').innerHTML=F.map(f=>`<details><summary>${f[0]}</summary><p class="mute mt-3">${f[1]}</p></details>`).join('');
+$('pick').innerHTML=S.map(s=>`<option>${s[0]}</option>`).join('');
+$('hours').innerHTML=C.hours.map(h=>`<p class="flex justify-between py-2" style="border-bottom:1px solid var(--line)"><span>${h[0]}</span><b>${h[1]}</b></p>`).join('');
+$('map').src=`https://maps.google.com/maps?q=${encodeURIComponent(C.address)}&output=embed`;
+$('social').innerHTML=Object.entries(C.social).filter(s=>s[1]).map(s=>`<a href="${s[1]}" target="_blank" rel="noopener">${s[0]}</a>`).join('<br>');
+$('year').textContent=new Date().getFullYear();
+if(!C.demo) all('.demo',e=>e.remove());
+
+$('mobile').innerHTML=$('menu').innerHTML.replace(/class="navlink"/g,'class="block py-2"')+'<a href="#contact" class="btn solid block mt-3">Book Appointment</a>';
+const toggle=o=>{$('mobile').classList.toggle('hidden',!o);$('burger').setAttribute('aria-expanded',o)};
+$('burger').onclick=()=>toggle($('mobile').classList.contains('hidden'));
+$('mobile').onclick=e=>{if(e.target.tagName==='A')toggle(false)};
+
+const d=new Date();d.setMinutes(d.getMinutes()-d.getTimezoneOffset());$('date').min=d.toISOString().slice(0,10);
+$('form').onsubmit=e=>{
+  e.preventDefault();
+  const f=Object.fromEntries(new FormData(e.target));
+  const url=wa(`Hello, I would like to book.\nName: ${f.name}\nPhone: ${f.phone}\nService: ${f.service}\nDate: ${f.date||'Any'}\nNote: ${f.note||'None'}`);
+  $('again').href=url;$('ok').classList.remove('hidden');window.open(url,'_blank','noopener');
+};
+
+if('IntersectionObserver' in window){
+  document.documentElement.classList.add('js');
+  const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}));
+  all('.reveal',e=>io.observe(e));
+}
+</script>
+</body>
+</html>
